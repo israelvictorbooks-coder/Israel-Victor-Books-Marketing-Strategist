@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en" class="js-loaded">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Me | Israel Victor | Professional Book Marketing</title>
+  <meta name="description" content="Contact Israel Victor to discuss book marketing for your title. Send a project enquiry with your book details, or email israelvictor.books@gmail.com directly. Every serious enquiry receives a personal reply.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-contact">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Site Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Israel Victor Professional Book Marketing Home">
+        <img
+          src="my logo.png"
+          alt="Israel Victor Logo"
+          class="brand-logo"
+          width="46"
+          height="46"
+          onerror="this.style.display='none'">
+        <div class="brand-text">
+          <span class="brand-name">Israel Victor</span>
+          <span class="brand-tagline">Book Marketing Strategist</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About Me</a></li>
+          <li class="nav-item"><a href="faq.html" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link nav-link-cta active" aria-current="page">Contact Me</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Page Hero -->
+    <section class="page-hero page-hero-compact">
+      <div class="container">
+        <div class="page-hero-inner">
+          <p class="eyebrow hero-animate-1">Contact Me</p>
+          <h1 class="page-hero-title hero-animate-2">Let's Talk About Your Book.</h1>
+          <p class="page-hero-description hero-animate-3">
+            Tell me about your title, where it stands today, and where you would like it to go. You will receive a personal, honest reply with a recommendation suited to your book, your timeline, and your budget. An enquiry places you under no obligation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Contact Information Column -->
+          <aside class="contact-info reveal-left" aria-label="Contact information">
+            <p class="eyebrow">Direct Contact</p>
+            <h2 id="contact-heading" class="section-title">The Shortest Route to a Real Conversation.</h2>
+            <div class="editorial-rule"></div>
+            <p>
+              You can reach me in two ways: through the enquiry form on this page, or by email. Both arrive directly with me, and both receive the same personal reply.
+            </p>
+            <span class="contact-email-label">Professional Email</span>
+            <a href="mailto:israelvictor.books@gmail.com" class="contact-email-link">israelvictor.books@gmail.com</a>
+
+            <ul class="info-list">
+              <li><strong>What to include:</strong> your book's title, its genre, its current status (unpublished, newly released, or backlist), and what you hope marketing will achieve.</li>
+              <li><strong>Replies:</strong> every serious enquiry is read and answered personally. You will never receive an automated sales sequence.</li>
+              <li><strong>Authors at every stage:</strong> debut, self-published, traditionally published, and multi-book authors are all welcome to enquire.</li>
+              <li><strong>No pressure:</strong> if your book is not ready for professional marketing, or a smaller engagement fits better, I will say so plainly.</li>
+            </ul>
+
+            <p class="form-privacy-note">
+              There are no booking systems, call schedulers, or third-party contact channels on this website. The enquiry form and email above are the only ways to reach me, by design.
+            </p>
+          </aside>
+
+          <!-- Enquiry Form Panel -->
+          <div class="contact-form-panel reveal-right">
+            <h2 class="form-heading">Project Enquiry Form</h2>
+            <p class="form-intro">
+              Complete the fields below and your enquiry will be sent directly to me. A brief description of your book and goals helps me give you a specific answer rather than a general one. Fields marked with an asterisk are required.
+            </p>
+
+            <form id="enquiry-form" method="POST" action="https://formspree.io/f/xeakokqb" novalidate>
+              <div class="form-grid">
+
+                <div class="form-field">
+                  <label class="form-label" for="name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form-input"
+                    placeholder="e.g. Sarah Collins"
+                    autocomplete="name"
+                    required
+                    aria-describedby="err-name">
+                  <p class="field-error" id="err-name">Please enter your full name.</p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form-input"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                    aria-describedby="err-email">
+                  <p class="field-error" id="err-email">Please enter a valid email address.</p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="book-title">Book Title <span class="req" aria-hidden="true">*</span></label>
+                  <input
+                    type="text"
+                    id="book-title"
+                    name="book_title"
+                    class="form-input"
+                    placeholder="The title of your book"
+                    required
+                    aria-describedby="err-book-title">
+                  <p class="field-error" id="err-book-title">Please enter the title of your book.</p>
+                </div>
+
+                <div class="form-field">
+                  <label class="form-label" for="book-genre">Book Genre <span class="req" aria-hidden="true">*</span></label>
+                  <select
+                    id="book-genre"
+                    name="book_genre"
+                    class="form-select"
+                    required
+                    aria-describedby="err-book-genre">
+                    <option value="" selected>Please select an option</option>
+                    <option value="Literary Fiction">Literary Fiction</option>
+                    <option value="Mystery and Thriller">Mystery and Thriller</option>
+                    <option value="Romance">Romance</option>
+                    <option value="Science Fiction and Fantasy">Science Fiction and Fantasy</option>
+                    <option value="Historical Fiction">Historical Fiction</option>
+                    <option value="Young Adult">Young Adult</option>
+                    <option value="Children's Books">Children's Books</option>
+                    <option value="Memoir and Biography">Memoir and Biography</option>
+                    <option value="Business and Finance">Business and Finance</option>
+                    <option value="Self-Help and Personal Development">Self-Help and Personal Development</option>
+                    <option value="Health and Wellness">Health and Wellness</option>
+                    <option value="History and Current Affairs">History and Current Affairs</option>
+                    <option value="Religion and Spirituality">Religion and Spirituality</option>
+                    <option value="Poetry">Poetry</option>
+                    <option value="Multiple Books or Series">Multiple Books or Series</option>
+                    <option value="Other (described below)">Other (described below)</option>
+                  </select>
+                  <p class="field-error" id="err-book-genre">Please select your book's genre.</p>
+                </div>
+
+                <div class="form-field full">
+                  <label class="form-label" for="service-required">Service Required <span class="req" aria-hidden="true">*</span></label>
+                  <select
+                    id="service-required"
+                    name="service_required"
+                    class="form-select"
+                    required
+                    aria-describedby="err-service-required">
+                    <option value="" selected>Please select an option</option>
+                    <option value="Essential Book Promotion (package)">Essential Book Promotion (package)</option>
+                    <option value="Professional Book Marketing (package)">Professional Book Marketing (package)</option>
+                    <option value="Comprehensive Book Marketing (package)">Comprehensive Book Marketing (package)</option>
+                    <option value="Book Branding and Creative Design">Book Branding and Creative Design</option>
+                    <option value="Book Promotion and Advertising">Book Promotion and Advertising</option>
+                    <option value="Reader Outreach and Audience Development">Reader Outreach and Audience Development</option>
+                    <option value="Amazon and Book Discoverability">Amazon and Book Discoverability</option>
+                    <option value="Author Brand and Digital Presence">Author Brand and Digital Presence</option>
+                    <option value="Publicity and Media Outreach">Publicity and Media Outreach</option>
+                    <option value="Marketing Strategy and Campaign Management">Marketing Strategy and Campaign Management</option>
+                    <option value="An individual service (described below)">An individual service (described below)</option>
+                    <option value="Not sure yet, I would like advice">Not sure yet, I would like advice</option>
+                  </select>
+                  <p class="field-error" id="err-service-required">Please select the service you require.</p>
+                </div>
+
+                <div class="form-field full">
+                  <label class="form-label" for="description">Brief Project Description <span class="req" aria-hidden="true">*</span></label>
+                  <textarea
+                    id="description"
+                    name="description"
+                    class="form-textarea"
+                    placeholder="Briefly describe your book, where it stands today, your goals, and any timeline or budget considerations."
+                    required
+                    aria-describedby="err-description"></textarea>
+                  <p class="field-error" id="err-description">Please include a brief description of your project.</p>
+                </div>
+
+                <!-- Honeypot field for spam protection, hidden from visitors -->
+                <div class="hp-field" aria-hidden="true">
+                  <label for="company">Company</label>
+                  <input type="text" id="company" name="_gotcha" tabindex="-1" autocomplete="off">
+                </div>
+
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="form-submit" class="btn btn-primary form-submit">
+                  <span class="spinner" aria-hidden="true"></span>
+                  <span class="submit-label">Send Project Enquiry</span>
+                </button>
+              </div>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+              <p class="form-privacy-note">
+                This form submits directly through Formspree. The details you provide are used only to reply to your enquiry and are never used for any other purpose.
+              </p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- What Happens After You Enquire -->
+    <section class="section section-cream" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <p class="eyebrow">After You Enquire</p>
+          <h2 id="process-heading" class="section-title">What Happens Next.</h2>
+          <div class="editorial-rule"></div>
+          <p>
+            Sending an enquiry commits you to nothing. Here is the sequence that follows, from your message to an agreed engagement.
+          </p>
+        </div>
+
+        <div class="editorial-row-list stagger-group">
+          <article class="editorial-row reveal">
+            <span class="editorial-row-num">01</span>
+            <div>
+              <h3 class="editorial-row-title">Your Enquiry Is Reviewed</h3>
+              <p class="editorial-row-text">
+                I read your details personally, and where your book is already published, I look at its retail listing, presentation, and current visibility before forming any opinion.
+              </p>
+            </div>
+          </article>
+
+          <article class="editorial-row reveal">
+            <span class="editorial-row-num">02</span>
+            <div>
+              <h3 class="editorial-row-title">You Receive a Recommendation</h3>
+              <p class="editorial-row-text">
+                You receive an honest reply: a package, an individual service, or simply advice if your book is not yet ready for professional promotion. Scope and cost are discussed openly at this stage.
+              </p>
+            </div>
+          </article>
+
+          <article class="editorial-row reveal">
+            <span class="editorial-row-num">03</span>
+            <div>
+              <h3 class="editorial-row-title">We Agree the Scope</h3>
+              <p class="editorial-row-text">
+                Work begins only when the plan, timeline, and cost suit you. Until then, you are free to take the recommendation, ask questions, or walk away with no obligation.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="index.html" class="footer-brand-link">
+            <img
+              src="my logo.png"
+              alt="Israel Victor Logo"
+              class="footer-logo"
+              width="40"
+              height="40"
+              onerror="this.style.display='none'">
+            <div>
+              <span class="footer-brand-name">Israel Victor</span>
+              <span class="footer-brand-sub">Professional Book Marketing</span>
+            </div>
+          </a>
+          <p class="footer-bio">
+            Helping authors develop visibility, connect with relevant readers, strengthen their author brands, and market their books strategically.
+          </p>
+        </div>
+
+        <div class="footer-nav-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="contact.html">Contact Me</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <h3 class="footer-heading">Core Focus Areas</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#branding-design">Book Branding &amp; Design</a></li>
+            <li><a href="services.html#promotion-advertising">Book Promotion &amp; Ads</a></li>
+            <li><a href="services.html#reader-outreach">Reader &amp; Blogger Outreach</a></li>
+            <li><a href="services.html#amazon-discoverability">Amazon Discoverability</a></li>
+            <li><a href="services.html#strategy-management">Marketing Strategy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h3 class="footer-heading">Direct Enquiry</h3>
+          <p class="footer-contact-note">
+            Have a question about promoting your book or selecting the right marketing package? Send an email or use the project enquiry form.
+          </p>
+          <a href="mailto:israelvictor.books@gmail.com" class="footer-email">israelvictor.books@gmail.com</a>
+          <div class="footer-cta-wrap">
+            <a href="contact.html" class="btn btn-secondary btn-sm">Go to Contact Form</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="current-year">2025</span> Israel Victor. Professional Book Marketing. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inline Vanilla JavaScript for Navigation, Scroll Animations, and Contact Form -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Set dynamic copyright year
+      var yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      // Mobile Navigation Toggle
+      var navToggle = document.getElementById('nav-toggle');
+      var siteNav = document.getElementById('site-nav');
+      var siteHeader = document.getElementById('site-header');
+
+      if (navToggle && siteNav) {
+        navToggle.addEventListener('click', function () {
+          var isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+          navToggle.setAttribute('aria-expanded', String(!isExpanded));
+          siteNav.classList.toggle('is-open');
+          document.body.classList.toggle('nav-open');
+        });
+
+        // Close mobile menu when pressing Escape
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && siteNav.classList.contains('is-open')) {
+            navToggle.setAttribute('aria-expanded', 'false');
+            siteNav.classList.remove('is-open');
+            document.body.classList.remove('nav-open');
+            navToggle.focus();
+          }
+        });
+      }
+
+      // Subtle header elevation on scroll
+      function handleHeaderScroll() {
+        if (!siteHeader) return;
+        if (window.scrollY > 24) {
+          siteHeader.classList.add('is-scrolled');
+        } else {
+          siteHeader.classList.remove('is-scrolled');
+        }
+      }
+      window.addEventListener('scroll', handleHeaderScroll, { passive: true });
+      handleHeaderScroll();
+
+      // Scroll-triggered Reveal Animations (respecting prefers-reduced-motion)
+      var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
+
+      if (prefersReducedMotion) {
+        revealElements.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {
+          root: null,
+          rootMargin: '0px 0px -50px 0px',
+          threshold: 0.1
+        });
+
+        revealElements.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealElements.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+
+      /* ==================================================================
+         CONTACT FORM: validation, loading state, and Formspree submission
+         ================================================================== */
+
+      var FORMSPREE_ENDPOINT = 'https://formspree.io/f/xeakokqb';
+      var form = document.getElementById('enquiry-form');
+      var submitBtn = document.getElementById('form-submit');
+      var statusBox = document.getElementById('form-status');
+
+      var fields = [
+        { el: document.getElementById('name'), errorId: 'err-name', type: 'text' },
+        { el: document.getElementById('email'), errorId: 'err-email', type: 'email' },
+        { el: document.getElementById('book-title'), errorId: 'err-book-title', type: 'text' },
+        { el: document.getElementById('book-genre'), errorId: 'err-book-genre', type: 'text' },
+        { el: document.getElementById('service-required'), errorId: 'err-service-required', type: 'text' },
+        { el: document.getElementById('description'), errorId: 'err-description', type: 'text' }
+      ];
+
+      function emailIsValid(value) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value);
+      }
+
+      function showFieldError(field) {
+        if (!field.el) return;
+        var wrapper = field.el.closest('.form-field');
+        if (wrapper) {
+          wrapper.classList.add('field-invalid');
+        }
+        field.el.setAttribute('aria-invalid', 'true');
+      }
+
+      function clearFieldError(field) {
+        if (!field.el) return;
+        var wrapper = field.el.closest('.form-field');
+        if (wrapper) {
+          wrapper.classList.remove('field-invalid');
+        }
+        field.el.setAttribute('aria-invalid', 'false');
+      }
+
+      function validateField(field) {
+        if (!field.el) return true;
+        var value = field.el.value.trim();
+        var valid = true;
+
+        if (value === '') {
+          valid = false;
+        } else if (field.type === 'email' && !emailIsValid(value)) {
+          valid = false;
+        }
+
+        if (valid) {
+          clearFieldError(field);
+        } else {
+          showFieldError(field);
+        }
+        return valid;
+      }
+
+      // Clear an error as soon as the visitor starts correcting the field
+      fields.forEach(function (field) {
+        if (!field.el) return;
+        field.el.addEventListener('input', function () {
+          if (field.el.getAttribute('aria-invalid') === 'true') {
+            validateField(field);
+          }
+        });
+        field.el.addEventListener('change', function () {
+          if (field.el.getAttribute('aria-invalid') === 'true') {
+            validateField(field);
+          }
+        });
+      });
+
+      function setStatus(kind, messageHtml) {
+        if (!statusBox) return;
+        statusBox.className = 'form-status ' + kind;
+        statusBox.innerHTML = messageHtml;
+      }
+
+      function clearStatus() {
+        if (!statusBox) return;
+        statusBox.className = 'form-status';
+        statusBox.innerHTML = '';
+      }
+
+      function setLoading(isLoading) {
+        if (!submitBtn) return;
+        if (isLoading) {
+          submitBtn.classList.add('is-loading');
+          submitBtn.setAttribute('disabled', 'disabled');
+        } else {
+          submitBtn.classList.remove('is-loading');
+          submitBtn.removeAttribute('disabled');
+        }
+      }
+
+      function showSuccess() {
+        setStatus('is-success',
+          '<strong>Your enquiry has been sent.</strong> Thank you for getting in touch. ' +
+          'Your details have been received and I will reply to the email address you provided. ' +
+          'If your message is urgent, you can also write to me directly at ' +
+          '<a href="mailto:israelvictor.books@gmail.com">israelvictor.books@gmail.com</a>.'
+        );
+      }
+
+      function showError() {
+        setStatus('is-error',
+          '<strong>Your enquiry could not be sent.</strong> Something interrupted the connection, ' +
+          'or the form service is temporarily unavailable. Please try again in a few moments, ' +
+          'or email me directly at ' +
+          '<a href="mailto:israelvictor.books@gmail.com">israelvictor.books@gmail.com</a> ' +
+          'and I will receive your message that way.'
+        );
+      }
+
+      if (form && submitBtn) {
+        form.addEventListener('submit', function (event) {
+          event.preventDefault();
+          clearStatus();
+
+          // Validate every required field
+          var allValid = true;
+          var firstInvalid = null;
+
+          fields.forEach(function (field) {
+            var valid = validateField(field);
+            if (!valid) {
+              allValid = false;
+              if (!firstInvalid) {
+                firstInvalid = field.el;
+              }
+            }
+          });
+
+          if (!allValid) {
+            if (firstInvalid) {
+              firstInvalid.focus();
+            }
+            return;
+          }
+
+          // Honeypot check: silently finish if a bot filled the hidden field
+          var gotcha = form.querySelector('input[name="_gotcha"]');
+          if (gotcha && gotcha.value !== '') {
+            showSuccess();
+            return;
+          }
+
+          // Collect the form data
+          var data = {
+            name: document.getElementById('name').value.trim(),
+            email: document.getElementById('email').value.trim(),
+            book_title: document.getElementById('book-title').value.trim(),
+            book_genre: document.getElementById('book-genre').value,
+            service_required: document.getElementById('service-required').value,
+            description: document.getElementById('description').value.trim()
+          };
+
+          // Submit to Formspree with a loading state
+          setLoading(true);
+
+          fetch(FORMSPREE_ENDPOINT, {
+            method: 'POST',
+            headers: {
+              'Accept': 'application/json',
+              'Content-Type': 'application/json'
+            },
+            body: JSON.stringify(data)
+          }).then(function (response) {
+            if (response.ok) {
+              form.reset();
+              fields.forEach(clearFieldError);
+              showSuccess();
+            } else {
+              showError();
+            }
+          }).catch(function () {
+            showError();
+          }).then(function () {
+            // Runs after either outcome: always restore the button
+            setLoading(false);
+            if (statusBox) {
+              statusBox.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'nearest' });
+            }
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
