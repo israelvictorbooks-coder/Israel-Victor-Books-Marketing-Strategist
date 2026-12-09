@@ -1,29 +1,195 @@
+```html
 <!DOCTYPE html>
-<html lang="en" class="js-loaded">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Book Marketing Services | Israel Victor</title>
-  <meta name="description" content="Explore the complete book marketing services of Israel Victor: book branding and design, Amazon advertising, reader outreach, retail discoverability, author platform building, publicity, and full campaign strategy.">
+  <meta name="description" content="Explore Israel Victor's 7 comprehensive book marketing pillars covering all 72 individual services, from book branding and paid advertising to reader outreach, Amazon discoverability, and campaign strategy.">
+  <title>Book Marketing Services | Israel Victor | Professional Book Marketing</title>
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
   <link rel="stylesheet" href="style.css">
+
+  <!-- Scoped layout fixes: Guarantees 100% visibility, eliminates blank screens, and prevents text squishing -->
+  <style>
+    /* 1. VISIBILITY OVERRIDE: Ensure all content is 100% visible immediately */
+    .page-services .reveal,
+    .page-services .reveal-left,
+    .page-services .reveal-right,
+    html.js-loaded .page-services .reveal,
+    html.js-loaded .page-services .reveal-left,
+    html.js-loaded .page-services .reveal-right {
+      opacity: 1 !important;
+      transform: none !important;
+      visibility: visible !important;
+      transition: none !important;
+    }
+
+    /* 2. LAYOUT FIX: Robust Two-Column Grid that never collapses */
+    .page-services .category-grid {
+      display: grid !important;
+      grid-template-columns: 1fr 420px !important;
+      gap: 3.5rem !important;
+      align-items: start !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .page-services .category-grid-reverse {
+      grid-template-columns: 420px 1fr !important;
+    }
+    .page-services .category-content {
+      width: 100% !important;
+      min-width: 0 !important; /* Critical: Prevents grid child from collapsing */
+      box-sizing: border-box !important;
+    }
+    .page-services .category-media-column {
+      width: 100% !important;
+      min-width: 0 !important;
+      box-sizing: border-box !important;
+    }
+    .page-services .category-media-sticky {
+      position: -webkit-sticky !important;
+      position: sticky !important;
+      top: 100px !important;
+    }
+
+    /* 3. IMAGE FRAME: Guarantees pictures always display cleanly */
+    .page-services .category-media-frame {
+      width: 100% !important;
+      height: 440px !important;
+      min-height: 440px !important;
+      background-color: #EDE4D2 !important;
+      border: 1px solid #EDE4D2 !important;
+      border-radius: 8px !important;
+      overflow: hidden !important;
+      box-shadow: 0 16px 36px rgba(20, 37, 54, 0.10) !important;
+      position: relative !important;
+      display: block !important;
+    }
+    .page-services .category-media-frame img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      display: block !important;
+    }
+
+    /* 4. EDITORIAL CARDS: Balanced 2-column breakdown */
+    .page-services .category-deep-dive {
+      display: grid !important;
+      grid-template-columns: 1fr 1fr !important;
+      gap: 1.25rem !important;
+      margin: 2rem 0 !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .page-services .deep-dive-card {
+      background: #FFFFFF !important;
+      border: 1px solid #EDE4D2 !important;
+      padding: 1.35rem !important;
+      border-radius: 6px !important;
+      box-sizing: border-box !important;
+    }
+    .page-services .deep-dive-title {
+      font-family: 'Plus Jakarta Sans', sans-serif !important;
+      font-size: 0.92rem !important;
+      font-weight: 700 !important;
+      color: #142536 !important;
+      margin-bottom: 0.6rem !important;
+      text-transform: uppercase !important;
+      letter-spacing: 0.04em !important;
+    }
+    .page-services .deep-dive-card p {
+      font-size: 0.92rem !important;
+      line-height: 1.6 !important;
+      color: #5A6675 !important;
+      margin: 0 !important;
+    }
+
+    /* 5. SERVICES LIST: Guarantees full-width horizontal expansion (Fixes 1-word-per-line bug) */
+    .page-services .services-list-container {
+      width: 100% !important;
+      margin-top: 2.2rem !important;
+      box-sizing: border-box !important;
+    }
+    .page-services .services-detailed-list {
+      display: block !important;
+      width: 100% !important;
+      list-style: none !important;
+      padding: 0 !important;
+      margin: 1.2rem 0 0 0 !important;
+      box-sizing: border-box !important;
+    }
+    .page-services .service-detail-item {
+      display: block !important;
+      width: 100% !important;
+      box-sizing: border-box !important;
+      padding: 1.15rem 1.35rem !important;
+      margin-bottom: 0.85rem !important;
+      background: #FAF7F0 !important;
+      border: 1px solid #EDE4D2 !important;
+      border-left: 4px solid #B69A62 !important;
+      border-radius: 4px !important;
+      font-size: 0.96rem !important;
+      line-height: 1.65 !important;
+      color: #1C2836 !important;
+      white-space: normal !important;
+      word-break: normal !important;
+    }
+    .page-services .service-num-badge {
+      display: inline-block !important;
+      font-family: 'Plus Jakarta Sans', sans-serif !important;
+      font-size: 0.78rem !important;
+      font-weight: 700 !important;
+      color: #B69A62 !important;
+      background: rgba(182, 154, 98, 0.12) !important;
+      padding: 0.15rem 0.5rem !important;
+      border-radius: 3px !important;
+      margin-right: 0.55rem !important;
+      vertical-align: middle !important;
+    }
+    .page-services .service-detail-item strong {
+      font-family: 'Plus Jakarta Sans', sans-serif !important;
+      font-weight: 700 !important;
+      color: #142536 !important;
+      margin-right: 0.35rem !important;
+      font-size: 0.98rem !important;
+    }
+
+    /* 6. RESPONSIVE BREAKPOINT */
+    @media (max-width: 1024px) {
+      .page-services .category-grid,
+      .page-services .category-grid-reverse {
+        grid-template-columns: 1fr !important;
+        gap: 2.5rem !important;
+      }
+      .page-services .category-deep-dive {
+        grid-template-columns: 1fr !important;
+      }
+      .page-services .category-media-column {
+        order: -1 !important;
+      }
+      .page-services .category-media-frame {
+        height: 380px !important;
+      }
+    }
+  </style>
 </head>
 <body class="page-services">
-  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Site Header (Logo intentionally omitted on Services page per brand rules) -->
+  <!-- Header: No logo on Services page per brand guidelines -->
   <header class="site-header" id="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand-link" aria-label="Israel Victor Professional Book Marketing Home">
-        <div class="brand-text">
+      <a href="index.html" class="brand-link" aria-label="Israel Victor Book Marketing Home">
+        <span class="brand-text">
           <span class="brand-name">Israel Victor</span>
-          <span class="brand-tagline">Book Marketing Strategist</span>
-        </div>
+          <span class="brand-tagline">Professional Book Marketing</span>
+        </span>
       </a>
 
-      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
         <span class="nav-toggle-bar"></span>
@@ -42,567 +208,1042 @@
     </div>
   </header>
 
-  <!-- Main Content -->
   <main id="main-content">
 
-    <!-- Page Hero -->
-    <section class="page-hero">
+    <!-- Page Header -->
+    <section class="page-header section-spacing-sm">
+      <div class="container text-center">
+        <span class="eyebrow">Strategic Marketing Catalogue</span>
+        <h1 class="page-title">Comprehensive Book Marketing Services</h1>
+        <div class="gold-divider"></div>
+        <p class="page-lead">
+          Every book requires a dedicated marketing framework tailored to its genre, reader expectations, and competitive landscape. Explore the seven core pillars of my practice, encompassing 72 specialized marketing services engineered to elevate your book from obscurity into sustained reader discoverability.
+        </p>
+      </div>
+    </section>
+
+    <!-- Scope Exclusion Notice -->
+    <section class="scope-notice-section">
       <div class="container">
-        <div class="page-hero-inner">
-          <p class="eyebrow hero-animate-1">Professional Book Marketing Services</p>
-          <h1 class="page-hero-title hero-animate-2">Complete Book Marketing Services, From First Impression to Lasting Readership.</h1>
-          <p class="page-hero-description hero-animate-3">
-            Every service a modern author needs to market a book with intention, organized into seven coordinated categories: creative presentation, paid promotion, reader outreach, retail discoverability, author platform, publicity, and full campaign strategy. Each category below explains what the work involves, why it matters, and exactly what is included.
+        <div class="scope-notice">
+          <div class="scope-notice-header">
+            <span class="scope-notice-icon" aria-hidden="true">&#9432;</span>
+            <h2 class="scope-notice-title">Important Scope &amp; Specialization Notice</h2>
+          </div>
+          <p class="scope-notice-text">
+            Israel Victor is exclusively a professional book marketing and author discoverability specialist. To preserve the highest standards of strategic excellence, my services are strictly dedicated to promotion, advertising, audience acquisition, brand development, and campaign management. I do not provide ghostwriting, manuscript editing, proofreading, interior book formatting, traditional publishing, or audiobook production. Every project is built upon completed, polished manuscripts ready for market visibility.
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Category Quick Navigation -->
-    <section class="section section-tight" aria-labelledby="categories-heading">
+    <!-- Category Jump Index -->
+    <section class="category-index-section">
       <div class="container">
-        <div class="section-header-center reveal">
-          <p class="eyebrow">Quick Navigation</p>
-          <h2 id="categories-heading" class="section-title">Seven Categories of Book Marketing Expertise.</h2>
-          <div class="editorial-rule"></div>
-          <p>All seventy-two individual services are organized into the categories below. Select any category to jump directly to its full breakdown.</p>
-        </div>
-
-        <div class="category-index-list reveal">
-          <a href="#branding-design" class="category-index-item">
-            <span class="ci-num">01</span>
-            <span class="ci-name">Book Branding &amp; Creative Design</span>
-            <span class="ci-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a href="#promotion-advertising" class="category-index-item">
-            <span class="ci-num">02</span>
-            <span class="ci-name">Book Promotion &amp; Advertising</span>
-            <span class="ci-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a href="#reader-outreach" class="category-index-item">
-            <span class="ci-num">03</span>
-            <span class="ci-name">Reader Outreach &amp; Audience Development</span>
-            <span class="ci-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a href="#amazon-discoverability" class="category-index-item">
-            <span class="ci-num">04</span>
-            <span class="ci-name">Amazon &amp; Book Discoverability</span>
-            <span class="ci-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a href="#author-brand" class="category-index-item">
-            <span class="ci-num">05</span>
-            <span class="ci-name">Author Brand &amp; Digital Presence</span>
-            <span class="ci-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a href="#publicity-media" class="category-index-item">
-            <span class="ci-num">06</span>
-            <span class="ci-name">Publicity &amp; Media Outreach</span>
-            <span class="ci-arrow" aria-hidden="true">&rarr;</span>
-          </a>
-          <a href="#strategy-management" class="category-index-item">
-            <span class="ci-num">07</span>
-            <span class="ci-name">Marketing Strategy &amp; Campaign Management</span>
-            <span class="ci-arrow" aria-hidden="true">&rarr;</span>
-          </a>
+        <div class="category-index-card">
+          <h2 class="category-index-title">Explore the Seven Strategic Pillars</h2>
+          <div class="category-index-grid">
+            <a href="#category-1" class="category-index-link">
+              <span class="index-num">01</span>
+              <span class="index-text">Book Branding &amp; Creative Design</span>
+              <span class="index-badge">10 Services</span>
+            </a>
+            <a href="#category-2" class="category-index-link">
+              <span class="index-num">02</span>
+              <span class="index-text">Book Promotion &amp; Advertising</span>
+              <span class="index-badge">11 Services</span>
+            </a>
+            <a href="#category-3" class="category-index-link">
+              <span class="index-num">03</span>
+              <span class="index-text">Reader Outreach &amp; Audience Development</span>
+              <span class="index-badge">12 Services</span>
+            </a>
+            <a href="#category-4" class="category-index-link">
+              <span class="index-num">04</span>
+              <span class="index-text">Amazon &amp; Book Discoverability</span>
+              <span class="index-badge">11 Services</span>
+            </a>
+            <a href="#category-5" class="category-index-link">
+              <span class="index-num">05</span>
+              <span class="index-text">Author Brand &amp; Digital Presence</span>
+              <span class="index-badge">9 Services</span>
+            </a>
+            <a href="#category-6" class="category-index-link">
+              <span class="index-num">06</span>
+              <span class="index-text">Publicity &amp; Media Outreach</span>
+              <span class="index-badge">7 Services</span>
+            </a>
+            <a href="#category-7" class="category-index-link">
+              <span class="index-num">07</span>
+              <span class="index-text">Marketing Strategy &amp; Campaign Management</span>
+              <span class="index-badge">12 Services</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Category 01: Book Branding and Creative Design -->
-    <section class="section section-ivory" id="branding-design" aria-labelledby="cat1-heading">
+    <!-- Category 01: Book Branding & Creative Design -->
+    <section class="category-section section-spacing" id="category-1">
       <div class="container">
         <div class="category-grid">
-          <div class="category-media reveal-left">
-            <figure class="editorial-frame">
-              <div class="media-zoom media-portrait">
-                <img
-                  src="images/services-branding.jpg"
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544947950-f32e4e02854b?auto=format&fit=crop&w=900&q=85';"
-                  alt="An open book held in a reader's hands in warm directional light"
-                  loading="lazy"
-                  width="600"
-                  height="800">
+          
+          <div class="category-content">
+            <div class="category-badge-wrap">
+              <span class="category-num">Pillar 01</span>
+              <span class="category-tag">Visual Identity &amp; Reader Conversion</span>
+            </div>
+            <h2 class="category-title">Book Branding and Creative Design</h2>
+            <div class="gold-divider-sm"></div>
+
+            <p class="category-lead">
+              Visual assets are the initial gateway between an author's manuscript and potential readers. In crowded digital marketplaces, readers evaluate quality within seconds. This pillar establishes a cohesive visual language that honors genre conventions, commands attention in search results, and converts casual browsers into committed buyers.
+            </p>
+
+            <div class="category-deep-dive">
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">What This Category Involves</h3>
+                <p>
+                  A complete visual and messaging transformation. I analyze top performing titles within your subgenre to identify prevailing typographic styles, focal hierarchies, color psychology, and composition structures. From custom cover overhauls and photorealistic 3D mockups to high-converting Amazon A+ Content and dynamic promotional video trailers, every asset is produced to convey prestige and commercial quality.
+                </p>
               </div>
-              <figcaption class="editorial-caption">Presentation is the first argument a book makes for itself.</figcaption>
-            </figure>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Why It Matters to Authors</h3>
+                <p>
+                  A brilliant manuscript cannot overcome poor visual packaging. When a book cover looks homemade or misaligned with its genre, advertising costs escalate and conversion rates collapse. Investing in high-tier branding establishes immediate artistic credibility and allows your paid promotion to perform at peak efficiency.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">The Core Problem It Addresses</h3>
+                <p>
+                  High advertising clicks paired with zero sales, high bounce rates on digital sales pages, and reader skepticism regarding self-published or independent titles. Professional branding eliminates amateur visual markers and positions the book alongside major publishing house releases.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Strategic Commercial Value</h3>
+                <p>
+                  Elevated retail conversion rates, lower cost-per-click on advertising channels, immediate recognition across digital platforms, and versatile creative collateral that supports your title across years of backlist promotions.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-list-container">
+              <h3 class="services-list-heading">Specific Services Included in Pillar 01 (10 Services):</h3>
+              <ol class="services-detailed-list">
+                <li class="service-detail-item">
+                  <span class="service-num-badge">01</span>
+                  <strong>Book cover design and redesign:</strong> Comprehensive market analysis, genre-calibrated typography, focal point balancing, and full wrap production for digital and print formats.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">02</span>
+                  <strong>Book mockup design:</strong> Photorealistic 3D paperback, hardcover, Kindle, and multi-device composite mockups for advertising and editorial press kits.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">03</span>
+                  <strong>Promotional graphics:</strong> High-resolution banners, social media cards, quotation teasers, and announcement tiles optimized for Instagram, Facebook, and newsletter inclusion.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">04</span>
+                  <strong>Book launch graphics:</strong> Coordinated countdown badges, preorder announcements, release day celebratory banners, and bestseller milestone displays.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">05</span>
+                  <strong>Author branding:</strong> Distinctive typography, custom color palettes, signature styling guides, and iconography that unite your catalog across all platforms.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">06</span>
+                  <strong>Book description optimization:</strong> Compelling editorial sales copy utilizing consumer copywriting frameworks, emotional hooks, bold lead-ins, and strategic HTML formatting.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">07</span>
+                  <strong>Author biography development:</strong> Engaging, narrative author bios written for Amazon, retailer portals, and media releases that highlight credibility and personal connection.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">08</span>
+                  <strong>Amazon A+ Content design:</strong> Custom graphic modules, visual character highlights, comparison matrices, and publisher-grade graphics for your KDP product detail page.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">09</span>
+                  <strong>Book trailer creation:</strong> Cinematic, atmospheric video trailers combining professional motion typography, royalty-free footage, music scoring, and compelling hook narration.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">10</span>
+                  <strong>Short promotional videos:</strong> Fast-paced vertical and horizontal video snippets engineered for mobile consumption, TikTok, Instagram Reels, and YouTube Shorts.
+                </li>
+              </ol>
+            </div>
           </div>
 
-          <div class="category-content reveal-right">
-            <p class="eyebrow">Category 01 | Presentation &amp; Identity</p>
-            <h2 id="cat1-heading" class="category-title">Book Branding and Creative Design</h2>
-            <p class="category-desc">
-              This category covers the visual and editorial presentation layer of your book: the cover readers see first, the graphics that carry your promotions, the description that closes the sale, and the video assets that bring the story to life. Marketing begins here, because no advertising campaign can compensate for a first impression that does not inspire confidence.
-            </p>
-            <p class="category-note">
-              <strong>Why it matters:</strong> readers make judgments within seconds of seeing a book. A cover that signals the wrong genre, or a description that buries its strongest hook, removes your book from consideration before the story is ever read. The value of this work is a presentation that earns trust immediately and makes every later marketing effort more effective.
-            </p>
-
-            <ul class="service-list">
-              <li><strong>Book Cover Design and Redesign</strong><span>Original covers designed around your genre's visual language, or a considered redesign for a title whose current presentation is holding it back.</span></li>
-              <li><strong>Book Mockup Design</strong><span>Realistic three-dimensional renders of your book for retail pages, advertisements, press kits, and promotional banners.</span></li>
-              <li><strong>Promotional Graphics</strong><span>A coordinated set of marketing visuals, from quote graphics to promotional banners, produced in a style consistent with your book's identity.</span></li>
-              <li><strong>Book Launch Graphics</strong><span>Announcement, countdown, and release-day visuals that give your launch a polished, unified look across every channel.</span></li>
-              <li><strong>Author Branding</strong><span>A defined visual identity for you as an author, covering typography, color palette, and imagery used across your materials.</span></li>
-              <li><strong>Book Description Optimization</strong><span>A rewritten retail blurb built to hook attention in the opening lines, set clear expectations, and guide readers toward purchase.</span></li>
-              <li><strong>Author Biography Development</strong><span>A credible, well-structured biography written in multiple lengths for retail pages, media kits, and guest features.</span></li>
-              <li><strong>Amazon A+ Content Design</strong><span>Enhanced visual modules beneath your Amazon listing that showcase the world of your book, its themes, and its strongest selling points.</span></li>
-              <li><strong>Book Trailer Creation</strong><span>A cinematic book trailer that captures the mood, premise, and emotional tone of your book for use in advertising and outreach.</span></li>
-              <li><strong>Short Promotional Videos</strong><span>Brief vertical and horizontal videos produced for digital feeds, paid placements, and launch announcements.</span></li>
-            </ul>
+          <div class="category-media-column">
+            <div class="category-media-sticky">
+              <div class="category-media-frame">
+                <img 
+                  src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=80" 
+                  alt="Book cover presentation and creative branding design" 
+                  class="category-image"
+                  width="900" 
+                  height="600"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=80';">
+                <div class="category-media-caption">
+                  <span class="caption-pillar">Pillar 01</span>
+                  <span class="caption-desc">Book Branding, A+ Content &amp; Design Architecture</span>
+                </div>
+              </div>
+              <div class="category-quote-box">
+                <p class="quote-text">"Visual packaging is the unspoken promise you make to your reader regarding the quality of your storytelling."</p>
+                <span class="quote-author">Israel Victor</span>
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- Category 02: Book Promotion and Advertising -->
-    <section class="section section-cream" id="promotion-advertising" aria-labelledby="cat2-heading">
+    <!-- Category 02: Book Promotion & Advertising -->
+    <section class="category-section category-section-alt section-spacing" id="category-2">
       <div class="container">
-        <div class="category-grid category-grid-flip">
-          <div class="category-media reveal-right">
-            <figure class="editorial-frame">
-              <div class="media-zoom media-portrait">
-                <img
-                  src="images/services-advertising.jpg"
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85';"
-                  alt="Laptop screen displaying advertising performance charts and campaign metrics"
-                  loading="lazy"
-                  width="600"
-                  height="800">
+        <div class="category-grid category-grid-reverse">
+          
+          <div class="category-content">
+            <div class="category-badge-wrap">
+              <span class="category-num">Pillar 02</span>
+              <span class="category-tag">Paid Media &amp; Campaign Scalability</span>
+            </div>
+            <h2 class="category-title">Book Promotion and Advertising</h2>
+            <div class="gold-divider-sm"></div>
+
+            <p class="category-lead">
+              Paid advertising is not a gamble; it is a systematic testing discipline. Without strategic media buying, even exceptional titles remain unnoticed beneath millions of competing listings. This pillar focuses on targeted, data-backed ad campaigns across Amazon and social platforms that deliver qualified buyers without burning capital on uncalibrated clicks.
+            </p>
+
+            <div class="category-deep-dive">
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">What This Category Involves</h3>
+                <p>
+                  End-to-end management of paid marketing pipelines. We construct structured Amazon Sponsored Products, Sponsored Brands, and category targeting structures alongside laser-focused Meta ad sets. Every campaign is monitored daily, adjusting bids, negative keyword exclusions, and placement modifiers based on real cost-per-click and conversion indicators.
+                </p>
               </div>
-              <figcaption class="editorial-caption">Paid promotion works best when every result is measured and every decision is accountable.</figcaption>
-            </figure>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Why It Matters to Authors</h3>
+                <p>
+                  Retail search engines award organic visibility to books that generate consistent sales velocity. Paid advertising provides the initial momentum necessary to trigger retailer recommendation algorithms, keeping your book visible in "Customers Also Bought" carousels long after an ad campaign concludes.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">The Core Problem It Addresses</h3>
+                <p>
+                  Wasted promotional budgets on broad, irrelevant audiences, runaway Advertising Cost of Sales (ACOS), sudden sales droughts after release week, and total lack of clarity regarding which marketing dollars are actually yielding reader purchases.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Strategic Commercial Value</h3>
+                <p>
+                  Predictable reader acquisition costs, increased organic algorithmic ranking, revived sales for stagnant backlist books, and scalable growth trajectories for new releases and ongoing book series.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-list-container">
+              <h3 class="services-list-heading">Specific Services Included in Pillar 02 (11 Services):</h3>
+              <ol class="services-detailed-list">
+                <li class="service-detail-item">
+                  <span class="service-num-badge">01</span>
+                  <strong>Amazon Ads management:</strong> Keyword research, bid management, search term harvesting, and daily campaign pruning for Sponsored Products and Brands.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">02</span>
+                  <strong>Facebook and Instagram advertising:</strong> Highly segmented audience targeting, carousel ads, video storytelling campaigns, and retargeting custom audiences.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">03</span>
+                  <strong>Paid promotional campaigns:</strong> Strategic placement with reputable literary newsletters, genre discount curators, and dedicated reader discount portals.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">04</span>
+                  <strong>Book launch promotion:</strong> High-impact multi-channel launch bursts designed to generate early algorithmic rank spikes during the crucial first 30 days.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">05</span>
+                  <strong>Preorder campaigns:</strong> Strategic advertising pipelines to build anticipation, capture early sales commitments, and maximize first-day delivery volume.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">06</span>
+                  <strong>Discount and free book promotions:</strong> Structured price-drop campaigns coordinated with reader deal sites to trigger chart climbing and newsletter cross-pollination.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">07</span>
+                  <strong>Backlist promotion:</strong> Strategic marketing resuscitation for older titles, reconnecting established catalog works with fresh reader cohorts.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">08</span>
+                  <strong>Book series promotion:</strong> Read-through optimization, Book 1 loss-leader advertising models, and sequel retargeting funnels designed to maximize reader lifetime value.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">09</span>
+                  <strong>Audience research:</strong> Granular identification of comparable authors, lookalike demographics, reader interests, and genre reading habits.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">10</span>
+                  <strong>Advertising creative development:</strong> High-converting image variations, headline copy testing, hook testing, and dynamic creative assets for ad platforms.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">11</span>
+                  <strong>Campaign monitoring and optimization:</strong> Weekly bid restructuring, negative keyword refinement, spend reallocations, and transparent performance analysis.
+                </li>
+              </ol>
+            </div>
           </div>
 
-          <div class="category-content reveal-left">
-            <p class="eyebrow">Category 02 | Paid Visibility</p>
-            <h2 id="cat2-heading" class="category-title">Book Promotion and Advertising</h2>
-            <p class="category-desc">
-              These services handle the paid and structured side of promotion: deciding where budget goes, which audiences see your book, and how campaigns are adjusted as results arrive. The work spans the major advertising platforms as well as timed promotional events around launches, preorders, price changes, and backlist revivals.
-            </p>
-            <p class="category-note">
-              <strong>Why it matters:</strong> most books do not struggle because of quality; they struggle to reach enough of the right buyers. Structured promotion concentrates attention at the moments that matter most and keeps spending accountable through continuous monitoring and refinement.
-            </p>
-
-            <ul class="service-list">
-              <li><strong>Amazon Ads Management</strong><span>Planning, setup, and ongoing refinement of Sponsored Products campaigns, including keyword targeting, category targeting, and bid management.</span></li>
-              <li><strong>Facebook and Instagram Advertising</strong><span>Ad campaigns built on reader interest, comparable author audiences, and behavioral targeting relevant to your genre.</span></li>
-              <li><strong>Paid Promotional Campaigns</strong><span>Coordinated paid pushes across vetted book promotion newsletters, deal sites, and advertising networks matched to your goals and budget.</span></li>
-              <li><strong>Book Launch Promotion</strong><span>A concentrated campaign around release week designed to build early visibility, reader engagement, and retail momentum.</span></li>
-              <li><strong>Preorder Campaigns</strong><span>Structured promotion during the preorder window to gather early orders and reader anticipation before publication day.</span></li>
-              <li><strong>Discount and Free Book Promotions</strong><span>Strategically timed price promotions used to reach new readers, drive read-through in a series, or revive interest in an existing title.</span></li>
-              <li><strong>Backlist Promotion</strong><span>Renewed marketing attention for previously published books that still hold genuine readership potential.</span></li>
-              <li><strong>Book Series Promotion</strong><span>Cross-promotion strategies that use the first installment to drive consistent read-through across every book in the series.</span></li>
-              <li><strong>Audience Research</strong><span>Identification of the reader demographics, subgenre interests, and buying habits most likely to respond to your book.</span></li>
-              <li><strong>Advertising Creative Development</strong><span>Ad copy, static imagery, and short-form video concepts built specifically to perform in each platform's ad format.</span></li>
-              <li><strong>Campaign Monitoring and Optimization</strong><span>Ongoing review of click-through rates, cost per click, and conversion signals, with adjustments to targeting and creative as data accumulates.</span></li>
-            </ul>
+          <div class="category-media-column">
+            <div class="category-media-sticky">
+              <div class="category-media-frame">
+                <img 
+                  src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" 
+                  alt="Advertising performance analytics and campaign monitoring" 
+                  class="category-image"
+                  width="900" 
+                  height="600"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80';">
+                <div class="category-media-caption">
+                  <span class="caption-pillar">Pillar 02</span>
+                  <span class="caption-desc">Data-Driven Paid Advertising &amp; Conversion Optimization</span>
+                </div>
+              </div>
+              <div class="category-quote-box">
+                <p class="quote-text">"Effective advertising does not convince uninterested people to buy; it places your work directly in the path of readers already hungry for your genre."</p>
+                <span class="quote-author">Israel Victor</span>
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- Category 03: Reader Outreach and Audience Development -->
-    <section class="section" id="reader-outreach" aria-labelledby="cat3-heading">
-      <div class="container">
-        <div class="category-grid">
-          <div class="category-media reveal-left">
-            <figure class="editorial-frame">
-              <div class="media-zoom media-portrait">
-                <img
-                  src="images/services-outreach.jpg"
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=900&q=85';"
-                  alt="A reader absorbed in a book on a bench beneath trees"
-                  loading="lazy"
-                  width="600"
-                  height="800">
-              </div>
-              <figcaption class="editorial-caption">Word of mouth begins where readers already gather and talk.</figcaption>
-            </figure>
-          </div>
-
-          <div class="category-content reveal-right">
-            <p class="eyebrow">Category 03 | Community &amp; Word of Mouth</p>
-            <h2 id="cat3-heading" class="category-title">Reader Outreach and Audience Development</h2>
-            <p class="category-desc">
-              This category moves from paid channels to human ones: book bloggers, literary influencers, reader communities, book clubs, newsletters, and the early readers who shape a book's first impressions. The aim is honest visibility inside the places where genuine recommendations are formed.
-            </p>
-            <p class="category-note">
-              <strong>Why it matters:</strong> word of mouth remains the most trusted form of book discovery. A recommendation from a respected blogger, an engaged book club, or an established reader community carries a credibility that advertising cannot buy, and it continues working long after a campaign ends.
-            </p>
-
-            <ul class="service-list">
-              <li><strong>Book Blogger Outreach</strong><span>Researching and pitching book bloggers whose genre focus and review policies align with your book.</span></li>
-              <li><strong>Book Influencer Outreach</strong><span>Collaboration with BookTok, Bookstagram, and BookTube creators whose audiences match your ideal readership.</span></li>
-              <li><strong>Reader Community Outreach</strong><span>Genuine placement and introductions within the reading communities, forums, and genre groups where your readers spend time.</span></li>
-              <li><strong>Book Club Promotion</strong><span>Positioning your book as a strong discussion selection for online and local book clubs, supported by reader discussion guides.</span></li>
-              <li><strong>Newsletter Promotion</strong><span>Placements and swaps in curated reader newsletters that reach active, genre-specific subscribers.</span></li>
-              <li><strong>Email Marketing Campaigns</strong><span>Planned email sequences that announce releases, share behind-the-scenes context, and encourage engagement without fatiguing your list.</span></li>
-              <li><strong>Advance Reader Copy Campaigns</strong><span>Organized distribution of ARCs before launch to build early awareness, word of mouth, and honest launch-week feedback.</span></li>
-              <li><strong>Ethical Review Outreach</strong><span>Honest, platform-compliant outreach to independent reviewers. Fabricated, purchased, or incentivized reviews are never part of my work.</span></li>
-              <li><strong>Reader Engagement Strategies</strong><span>Structured touchpoints and reader magnets that turn one-time buyers into readers who follow your future work.</span></li>
-              <li><strong>Newsletter Development</strong><span>Design, setup, welcome automation, and editorial planning for your own author newsletter.</span></li>
-              <li><strong>Reader Retention Strategies</strong><span>Ongoing communication between releases that keeps your existing readership warm and invested in your next book.</span></li>
-              <li><strong>Genre-Specific Audience Targeting</strong><span>Mapping audiences by subgenre, trope, and comparable titles so outreach reaches receptive readers first.</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Category 04: Amazon and Book Discoverability -->
-    <section class="section section-ivory" id="amazon-discoverability" aria-labelledby="cat4-heading">
-      <div class="container">
-        <div class="category-grid category-grid-flip">
-          <div class="category-media reveal-right">
-            <figure class="editorial-frame">
-              <div class="media-zoom media-portrait">
-                <img
-                  src="images/services-discoverability.jpg"
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1497633762265-9d179a990aac?auto=format&fit=crop&w=900&q=85';"
-                  alt="A row of colorful book spines lined on a shelf"
-                  loading="lazy"
-                  width="600"
-                  height="800">
-              </div>
-              <figcaption class="editorial-caption">Visibility starts with being found by the readers already searching.</figcaption>
-            </figure>
-          </div>
-
-          <div class="category-content reveal-left">
-            <p class="eyebrow">Category 04 | Search &amp; Retail Positioning</p>
-            <h2 id="cat4-heading" class="category-title">Amazon and Book Discoverability</h2>
-            <p class="category-desc">
-              These services strengthen the foundations of your book's retail presence: the keywords, browse categories, metadata, pricing, and profiles that determine whether a searching reader ever finds you. This foundational work underpins every other marketing activity.
-            </p>
-            <p class="category-note">
-              <strong>Why it matters:</strong> a significant share of book purchases begin with a retail search. When a book is indexed under weak keywords or buried in mismatched categories, its visibility depends on luck. Correcting this foundation means every advertisement, promotion, and piece of outreach lands on a listing that is built to convert.
-            </p>
-
-            <ul class="service-list">
-              <li><strong>Amazon KDP Listing Optimization</strong><span>A complete review and improvement of your KDP listing, aligning every field for stronger search indexing and page conversion.</span></li>
-              <li><strong>Book Keyword Research</strong><span>Research into the exact search phrases real readers type into Amazon, chosen to balance relevance, search volume, and competition.</span></li>
-              <li><strong>Amazon Category Research</strong><span>Identification of accurate, high-opportunity browse categories where your book can rank visibly alongside the right comparison titles.</span></li>
-              <li><strong>Book Metadata Optimization</strong><span>Clean, complete, strategically written metadata across subtitles, series fields, backend keywords, and BISAC classifications.</span></li>
-              <li><strong>Amazon Author Page Optimization</strong><span>An improved Amazon Author Central presence with polished imagery, updated biography, editorial reviews, and connected editions.</span></li>
-              <li><strong>Book Description Improvement</strong><span>Restructuring the retail description with clean HTML formatting, stronger scannability, and persuasive hooks for browsing shoppers.</span></li>
-              <li><strong>Retailer Listing Optimization</strong><span>Consistent, well-structured listings across Apple Books, Kobo, Barnes &amp; Noble, and Google Play so your presentation holds up everywhere.</span></li>
-              <li><strong>Book Pricing Strategy</strong><span>Pricing recommendations across eBook, paperback, and hardcover editions informed by genre norms, page count, and promotional goals.</span></li>
-              <li><strong>Search Visibility Improvement</strong><span>Practical listing and metadata adjustments that increase your book's likelihood of appearing in organic retail searches.</span></li>
-              <li><strong>Goodreads Discovery Strategy</strong><span>Strengthening your book's Goodreads edition details, author profile, and shelving visibility so readers can track and recommend it.</span></li>
-              <li><strong>Book Discoverability Research</strong><span>An audit of where your book currently appears in retail search, categories, and "also bought" carousels, and where gaps remain.</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Category 05: Author Brand and Digital Presence -->
-    <section class="section section-cream" id="author-brand" aria-labelledby="cat5-heading">
-      <div class="container">
-        <div class="category-grid">
-          <div class="category-media reveal-left">
-            <figure class="editorial-frame">
-              <div class="media-zoom media-portrait">
-                <img
-                  src="images/services-author-brand.jpg"
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85';"
-                  alt="A fountain pen resting on handwritten pages"
-                  loading="lazy"
-                  width="600"
-                  height="800">
-              </div>
-              <figcaption class="editorial-caption">An author platform turns one book's readers into a career's audience.</figcaption>
-            </figure>
-          </div>
-
-          <div class="category-content reveal-right">
-            <p class="eyebrow">Category 05 | Long-Term Platform</p>
-            <h2 id="cat5-heading" class="category-title">Author Brand and Digital Presence</h2>
-            <p class="category-desc">
-              A single book can find readers; an author brand keeps them. This category builds the platform that carries your career beyond any one release: your website, your profiles, your email list, and the consistent presence readers learn to recognize over time.
-            </p>
-            <p class="category-note">
-              <strong>Why it matters:</strong> readers follow authors they feel they know and trust. Building your presence between releases means each new book begins with an audience already waiting, so every campaign compounds instead of starting from zero.
-            </p>
-
-            <ul class="service-list">
-              <li><strong>Author Brand Positioning</strong><span>Defining what you stand for as an author, the themes uniting your work, and the impression you leave on your readership.</span></li>
-              <li><strong>Author Website Development</strong><span>A clean, professional author website presenting your books, your biography, newsletter signup, and media contact points.</span></li>
-              <li><strong>Author Platform Development</strong><span>Structured growth of your overall presence across the digital channels that matter most for your genre and readership.</span></li>
-              <li><strong>Author Profile Optimization</strong><span>Cohesive, updated profiles across retail sites and reader platforms so every touchpoint reflects the same professional standard.</span></li>
-              <li><strong>Email List Development</strong><span>Ethical strategies and reader magnets for growing a subscriber list of readers genuinely interested in your books.</span></li>
-              <li><strong>Reader Engagement</strong><span>Ongoing interaction frameworks through updates, bonus material, and direct communication that build familiarity over time.</span></li>
-              <li><strong>Content Marketing</strong><span>Planning and producing articles, essays, or reading resources that keep your audience engaged between releases.</span></li>
-              <li><strong>Brand Consistency</strong><span>Aligning your visual identity, tone of voice, and author messaging across every platform so readers recognize you immediately.</span></li>
-              <li><strong>Online Visibility Planning</strong><span>A practical roadmap showing where your author presence should appear, how often, and in what order of priority.</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Category 06: Publicity and Media Outreach -->
-    <section class="section" id="publicity-media" aria-labelledby="cat6-heading">
-      <div class="container">
-        <div class="category-grid category-grid-flip">
-          <div class="category-media reveal-right">
-            <figure class="editorial-frame">
-              <div class="media-zoom media-portrait">
-                <img
-                  src="images/services-publicity.jpg"
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512756290469-ec264b7fbf87?auto=format&fit=crop&w=900&q=85';"
-                  alt="A professional podcast microphone in a quiet studio"
-                  loading="lazy"
-                  width="600"
-                  height="800">
-              </div>
-              <figcaption class="editorial-caption">Earned media carries a credibility that paid placement cannot reproduce.</figcaption>
-            </figure>
-          </div>
-
-          <div class="category-content reveal-left">
-            <p class="eyebrow">Category 06 | Earned Media</p>
-            <h2 id="cat6-heading" class="category-title">Publicity and Media Outreach</h2>
-            <p class="category-desc">
-              Publicity introduces your book through trusted third parties: literary editors, podcasters, interviewers, and publications whose audiences already value what they recommend. This is earned coverage rather than paid placement, built on relevance and a compelling angle around your book.
-            </p>
-            <p class="category-note">
-              <strong>Why it matters:</strong> a well-matched podcast interview or literary feature reaches precisely the readers most likely to care about your subject, and the resulting coverage becomes lasting, credible social proof for your retail page and author profile.
-            </p>
-
-            <ul class="service-list">
-              <li><strong>Press Release Development</strong><span>A professional media announcement written to editorial standards, complete with hook, synopsis, author credentials, and review details.</span></li>
-              <li><strong>Literary Media Outreach</strong><span>Targeted pitching to literary editors, book columnists, and cultural reviewers with angles tailored to their readership.</span></li>
-              <li><strong>Podcast Outreach</strong><span>Identifying podcasts whose listeners care about your genre or nonfiction topic and pitching you as a guest interviewee.</span></li>
-              <li><strong>Author Interview Outreach</strong><span>Arranging written Q&amp;As and audio interviews with relevant literary blogs, newsletters, and digital publications.</span></li>
-              <li><strong>Guest Article Opportunities</strong><span>Pitching and placing bylined articles or essays written by you on publications that reach your target readers.</span></li>
-              <li><strong>Literary Publication Outreach</strong><span>Approaching literary magazines, genre journals, and independent book outlets appropriate to your book's style and subject.</span></li>
-              <li><strong>Digital Publicity Campaigns</strong><span>Coordinated publicity pushes combining press releases, podcast pitches, and guest features over a defined release window.</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Category 07: Marketing Strategy and Campaign Management -->
-    <section class="section section-ivory" id="strategy-management" aria-labelledby="cat7-heading">
+    <!-- Category 03: Reader Outreach & Audience Development -->
+    <section class="category-section section-spacing" id="category-3">
       <div class="container">
         <div class="category-grid">
-          <div class="category-media reveal-left">
-            <figure class="editorial-frame">
-              <div class="media-zoom media-portrait">
-                <img
-                  src="images/services-strategy.jpg"
-                  onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=85';"
-                  alt="Planning documents, a pen, and reading glasses arranged on a work table"
-                  loading="lazy"
-                  width="600"
-                  height="800">
+          
+          <div class="category-content">
+            <div class="category-badge-wrap">
+              <span class="category-num">Pillar 03</span>
+              <span class="category-tag">Community Building &amp; Word of Mouth</span>
+            </div>
+            <h2 class="category-title">Reader Outreach and Audience Development</h2>
+            <div class="gold-divider-sm"></div>
+
+            <p class="category-lead">
+              Algorithms change, but loyal readership communities endure. True commercial longevity in publishing relies on building direct relationships with enthusiastic readers, influential book bloggers, and dedicated reading communities who champion your books organically through word-of-mouth recommendations.
+            </p>
+
+            <div class="category-deep-dive">
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">What This Category Involves</h3>
+                <p>
+                  Methodical relationship building across the book community. I facilitate structured Advance Reader Copy (ARC) distribution to vetted genre reviewers, coordinate book club features, organize targeted blogger reviews, and implement automated email welcome series that turn one-time readers into lifelong brand advocates.
+                </p>
               </div>
-              <figcaption class="editorial-caption">Strategy is what turns separate tactics into one coherent campaign.</figcaption>
-            </figure>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Why It Matters to Authors</h3>
+                <p>
+                  Social proof is the strongest psychological catalyst in a reader's purchasing decision. A steady stream of genuine, ethical reader reviews provides the social validation prospective buyers need before clicking "Buy Now," while an owned email subscriber base shields you from third-party platform algorithm changes.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">The Core Problem It Addresses</h3>
+                <p>
+                  The dreaded "zero-review" trap upon release, isolation from target genre communities, low reader retention between book releases, and overdependence on rented audiences across social media channels.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Strategic Commercial Value</h3>
+                <p>
+                  Accumulation of ethical verified reviews, a dedicated street team ready to support future releases, sustainable email open and click rates, and durable word-of-mouth momentum that outlives paid ad bursts.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-list-container">
+              <h3 class="services-list-heading">Specific Services Included in Pillar 03 (12 Services):</h3>
+              <ol class="services-detailed-list">
+                <li class="service-detail-item">
+                  <span class="service-num-badge">01</span>
+                  <strong>Book blogger outreach:</strong> Personalized pitches to respected, active book bloggers within your specific fiction or non-fiction niche.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">02</span>
+                  <strong>Book influencer outreach:</strong> Strategic collaboration pitching to BookTok creators, Bookstagrammers, and YouTube reviewers who align with your tone.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">03</span>
+                  <strong>Reader community outreach:</strong> Meaningful engagement and introduction across dedicated genre forums, Reddit communities, and literary hubs.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">04</span>
+                  <strong>Book club promotion:</strong> Tailored reading group discussion guides, author Q&amp;A packages, and direct outreach to independent and online reading circles.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">05</span>
+                  <strong>Newsletter promotion:</strong> High-performing cross-promotions, co-op newsletter spots, and dedicated blast placements in genre author networks.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">06</span>
+                  <strong>Email marketing campaigns:</strong> Automated lead nurturing sequences, launch broadcasts, and regular editorial correspondence designed for high engagement.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">07</span>
+                  <strong>Advance Reader Copy campaigns:</strong> Managed ARC distribution workflows ensuring digital security, vetted recipient tracking, and release week follow-ups.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">08</span>
+                  <strong>Ethical review outreach:</strong> Transparent, guideline-compliant outreach to legitimate readers to solicit genuine feedback on Amazon and Goodreads without violating terms of service.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">09</span>
+                  <strong>Reader engagement strategies:</strong> Interactive reading challenges, reader surveys, behind-the-scenes content frameworks, and community-driven milestones.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">10</span>
+                  <strong>Newsletter development:</strong> Setup and design of professional author newsletters, subscriber signup incentives, reader magnets, and onboarding funnels.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">11</span>
+                  <strong>Reader retention strategies:</strong> Back-matter call-to-actions, reader loyalty sequences, and release bridges designed to keep readers invested across catalog gaps.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">12</span>
+                  <strong>Genre-specific audience targeting:</strong> Detailed behavioral profiling of dedicated reader demographics, identifying their buying patterns, preferred tropes, and seasonal interests.
+                </li>
+              </ol>
+            </div>
           </div>
 
-          <div class="category-content reveal-right">
-            <p class="eyebrow">Category 07 | Strategy &amp; Direction</p>
-            <h2 id="cat7-heading" class="category-title">Marketing Strategy and Campaign Management</h2>
-            <p class="category-desc">
-              Strategy is the connective layer of the whole discipline: research, planning, calendars, measurement, and the honest evaluation that keeps a campaign accountable to its goals. It answers the questions that determine everything else: who the book is for, where those readers are, and what should happen next.
-            </p>
-            <p class="category-note">
-              <strong>Why it matters:</strong> tactics without coordination waste budget and momentum. With a documented strategy, every activity serves a defined objective, progress is visible, and decisions to continue, adjust, or pause are grounded in evidence rather than guesswork.
-            </p>
-
-            <ul class="service-list">
-              <li><strong>Full Book Marketing Strategy</strong><span>A complete, documented marketing plan covering positioning, target audience, channel priorities, timeline, and budget allocation.</span></li>
-              <li><strong>Book Launch Planning</strong><span>A step-by-step launch roadmap from pre-release preparation through publication week and initial follow-up.</span></li>
-              <li><strong>Post-Launch Marketing</strong><span>Sustained promotional planning after the launch window to maintain retail visibility and support ongoing discovery.</span></li>
-              <li><strong>Competitor Research</strong><span>Analysis of comparable titles in your genre: their cover conventions, pricing, categories, review velocity, and promotional angles.</span></li>
-              <li><strong>Reader Demographic Research</strong><span>Profiling the specific readers most likely to buy your book and identifying the channels where they discover new titles.</span></li>
-              <li><strong>Genre Research</strong><span>Examination of current subgenre expectations, tropes, and positioning opportunities your book can occupy.</span></li>
-              <li><strong>Campaign Planning and Calendars</strong><span>Scheduling every promotional activity on a master timeline so advertising, outreach, and email reinforce one another.</span></li>
-              <li><strong>Performance Monitoring</strong><span>Regular tracking of ad metrics, retail rankings, and outreach responses while campaigns are active.</span></li>
-              <li><strong>Campaign Analysis</strong><span>Structured evaluation after each campaign phase, identifying what produced results, what underperformed, and why.</span></li>
-              <li><strong>Marketing Reports</strong><span>Clear, plain-language written reporting so you always understand progress, spend, and recommended next steps.</span></li>
-              <li><strong>Book Visibility Audits</strong><span>A diagnostic review of your current retail listings, metadata, cover signal, and author profiles with prioritized recommendations.</span></li>
-              <li><strong>Long-Term Marketing Planning</strong><span>Multi-release career planning so each new book builds directly on the readership earned by your previous titles.</span></li>
-            </ul>
+          <div class="category-media-column">
+            <div class="category-media-sticky">
+              <div class="category-media-frame">
+                <img 
+                  src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=80" 
+                  alt="Reader immersed in a book representing audience outreach and community" 
+                  class="category-image"
+                  width="900" 
+                  height="600"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80';">
+                <div class="category-media-caption">
+                  <span class="caption-pillar">Pillar 03</span>
+                  <span class="caption-desc">Reader Community Building, ARC Management &amp; Engagement</span>
+                </div>
+              </div>
+              <div class="category-quote-box">
+                <p class="quote-text">"A single reader who genuinely falls in love with your book will do more for your career than a thousand casual impressions."</p>
+                <span class="quote-author">Israel Victor</span>
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
     </section>
 
-    <!-- Scope and Engagement Guidance -->
-    <section class="section section-tight section-cream" aria-labelledby="scope-heading">
+    <!-- Category 04: Amazon & Book Discoverability -->
+    <section class="category-section category-section-alt section-spacing" id="category-4">
       <div class="container">
-        <div class="guidance-band reveal">
-          <h2 id="scope-heading" class="guidance-title">How These Services Can Be Engaged</h2>
-          <p>
-            Services can be booked individually, combined into a focused package, or managed together as a complete campaign under one strategy. If you are unsure where to begin, contact me with details about your book and I will recommend an approach suited to your genre, timeline, and budget.
-          </p>
-          <p>
-            My work is dedicated exclusively to book marketing and promotion. I do not offer manuscript editing, proofreading, interior formatting, ghostwriting, publishing, or audiobook production, so every service listed on this page is a dedicated marketing discipline.
-          </p>
+        <div class="category-grid category-grid-reverse">
+          
+          <div class="category-content">
+            <div class="category-badge-wrap">
+              <span class="category-num">Pillar 04</span>
+              <span class="category-tag">Search Engine Optimization &amp; Metadata</span>
+            </div>
+            <h2 class="category-title">Amazon and Book Discoverability</h2>
+            <div class="gold-divider-sm"></div>
+
+            <p class="category-lead">
+              Amazon is not merely an online retailer; it is the world's largest search engine for commercial books. If your metadata, backend keywords, and browse categories are misaligned, your ideal readers will never locate your work organically. This pillar decodes retailer search architecture to ensure your title surfaces where purchase intent is highest.
+            </p>
+
+            <div class="category-deep-dive">
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">What This Category Involves</h3>
+                <p>
+                  Deep algorithmic optimization across Kindle Direct Publishing and retailer platforms. I conduct extensive keyword research using specialized proprietary publishing tools, uncover high-demand, low-competition BISAC and Amazon browse paths, optimize backend metadata strings, and structure retail product pages for maximum search relevance.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Why It Matters to Authors</h3>
+                <p>
+                  Most book purchases on Amazon originate from reader search queries and category browsing. Without accurate category indexing and keyword alignment, your book is functionally invisible to prospective readers searching for specific tropes, topics, and comparable authors.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">The Core Problem It Addresses</h3>
+                <p>
+                  Books buried thousands of spots down in overcrowded, generic categories, wasted backend keyword slots with repetitive or irrelevant terms, poor indexing for popular genre search queries, and broken product detail page formatting.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Strategic Commercial Value</h3>
+                <p>
+                  Perpetual organic discovery that generates daily book sales without ongoing advertising spend, competitive category ranking badges, improved browse visibility, and cross-retailer metadata consistency.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-list-container">
+              <h3 class="services-list-heading">Specific Services Included in Pillar 04 (11 Services):</h3>
+              <ol class="services-detailed-list">
+                <li class="service-detail-item">
+                  <span class="service-num-badge">01</span>
+                  <strong>Amazon KDP listing optimization:</strong> Full diagnostic overhaul of title, subtitle, series designations, contributor fields, and backend configuration.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">02</span>
+                  <strong>Book keyword research:</strong> Deep algorithmic keyword harvesting to extract high-traffic, commercially relevant search phrases real readers type.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">03</span>
+                  <strong>Amazon category research:</strong> Identification and submission of strategic, high-opportunity browse nodes to maximize chart placement opportunities.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">04</span>
+                  <strong>Book metadata optimization:</strong> Meticulous alignment of ONIX data strings, series markers, edition information, and BISAC classifications.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">05</span>
+                  <strong>Amazon Author Page optimization:</strong> Creation and curation of a polished Author Central hub including author bios, bibliographies, photo galleries, and blog feeds.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">06</span>
+                  <strong>Book description improvement:</strong> Copywriting restructuring with search-friendly formatting, editorial pull quotes, bold headers, and high-impact calls to action.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">07</span>
+                  <strong>Retailer listing optimization:</strong> Standardizing and optimizing book product pages across Barnes &amp; Noble, Apple Books, Kobo, and Google Play.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">08</span>
+                  <strong>Book pricing strategy:</strong> Data-driven price modeling across formats (eBook, paperback, hardcover) calibrated to market sweet spots, royalties, and promotional cycles.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">09</span>
+                  <strong>Search visibility improvement:</strong> Strategic adjustments to title fields and keyword weighting to elevate search result rankings against competing titles.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">10</span>
+                  <strong>Goodreads discovery strategy:</strong> Profile enhancement, shelf placement strategies, giveaway management, and reader community positioning.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">11</span>
+                  <strong>Book discoverability research:</strong> Continuous competitive audits analyzing competitor pricing shifts, seasonal demand surges, and emergent genre keyword trends.
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="category-media-column">
+            <div class="category-media-sticky">
+              <div class="category-media-frame">
+                <img 
+                  src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=900&q=80" 
+                  alt="Extensive organized library shelves representing Amazon discoverability and catalog search" 
+                  class="category-image"
+                  width="900" 
+                  height="600"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80';">
+                <div class="category-media-caption">
+                  <span class="caption-pillar">Pillar 04</span>
+                  <span class="caption-desc">Metadata Architecture, KDP Optimization &amp; Retail Search</span>
+                </div>
+              </div>
+              <div class="category-quote-box">
+                <p class="quote-text">"If a reader searches for your exact story themes and cannot find your title, your book does not have an audience problem; it has a discoverability problem."</p>
+                <span class="quote-author">Israel Victor</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Category 05: Author Brand & Digital Presence -->
+    <section class="category-section section-spacing" id="category-5">
+      <div class="container">
+        <div class="category-grid">
+          
+          <div class="category-content">
+            <div class="category-badge-wrap">
+              <span class="category-num">Pillar 05</span>
+              <span class="category-tag">Platform Architecture &amp; Long-Term Equity</span>
+            </div>
+            <h2 class="category-title">Author Brand and Digital Presence</h2>
+            <div class="gold-divider-sm"></div>
+
+            <p class="category-lead">
+              Readers do not merely purchase individual books; they invest in the creative vision of authors they trust. A disjointed online presence undermines credibility and leaks potential readers. This pillar constructs a cohesive, professional digital footprint that establishes your authority and nurtures lasting relationships with your readership.
+            </p>
+
+            <div class="category-deep-dive">
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">What This Category Involves</h3>
+                <p>
+                  Architecting your permanent author platform. From author website positioning and email capture architecture to consistent cross-platform visual standards and organic content frameworks, this pillar ensures your public-facing persona accurately reflects your literary standard and makes it effortless for new readers to join your world.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Why It Matters to Authors</h3>
+                <p>
+                  Social media platforms rise and fall, but an author's owned platform (website, subscriber list, and brand positioning) represents permanent commercial equity. When you release your next book, an established platform provides immediate launch velocity without having to rebuild your audience from scratch.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">The Core Problem It Addresses</h3>
+                <p>
+                  Inconsistent visual branding across platforms, outdated or non-converting author websites, lack of an owned email list, and uncertainty regarding what content to produce to keep readers engaged between publications.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Strategic Commercial Value</h3>
+                <p>
+                  Direct, unmediated access to your audience, elevated prestige within your literary genre, higher reader lifetime value, and an established foundation for long-term multi-book publishing success.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-list-container">
+              <h3 class="services-list-heading">Specific Services Included in Pillar 05 (9 Services):</h3>
+              <ol class="services-detailed-list">
+                <li class="service-detail-item">
+                  <span class="service-num-badge">01</span>
+                  <strong>Author brand positioning:</strong> Defining your unique narrative identity, literary voice, core themes, and market differentiation in your genre.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">02</span>
+                  <strong>Author website development:</strong> Architecture, copy, and layout guidance for clean, mobile-responsive, conversion-focused author websites.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">03</span>
+                  <strong>Author platform development:</strong> Establishing the foundational digital ecosystem connecting your catalog, reader magnets, email lists, and media materials.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">04</span>
+                  <strong>Author profile optimization:</strong> Professional unification of social media bios, header graphics, pinned announcements, and call-to-action links.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">05</span>
+                  <strong>Email list development:</strong> Designing irresistible reader magnets, sample chapters, bonus epilogues, and high-converting signup forms.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">06</span>
+                  <strong>Reader engagement:</strong> Sustainable content themes and communication cadences that foster authentic reader loyalty without exhausting the author.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">07</span>
+                  <strong>Content marketing:</strong> Editorial topic calendars, blog post outlines, thought leadership essays, and story background pieces designed to attract organic search traffic.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">08</span>
+                  <strong>Brand consistency:</strong> Comprehensive visual and tone-of-voice style guides ensuring unified presentation across all public touchpoints.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">09</span>
+                  <strong>Online visibility planning:</strong> Strategic roadmap for expanding your digital footprint across genre podcasts, literary forums, and guest publications.
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="category-media-column">
+            <div class="category-media-sticky">
+              <div class="category-media-frame">
+                <img 
+                  src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=80" 
+                  alt="Author desk with notebook and fountain pen representing author platform development" 
+                  class="category-image"
+                  width="900" 
+                  height="600"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=900&q=80';">
+                <div class="category-media-caption">
+                  <span class="caption-pillar">Pillar 05</span>
+                  <span class="caption-desc">Author Platform, Digital Presence &amp; Brand Equity</span>
+                </div>
+              </div>
+              <div class="category-quote-box">
+                <p class="quote-text">"Your book is your product; your author platform is the institution that gives every future product immediate credibility."</p>
+                <span class="quote-author">Israel Victor</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Category 06: Publicity & Media Outreach -->
+    <section class="category-section category-section-alt section-spacing" id="category-6">
+      <div class="container">
+        <div class="category-grid category-grid-reverse">
+          
+          <div class="category-content">
+            <div class="category-badge-wrap">
+              <span class="category-num">Pillar 06</span>
+              <span class="category-tag">Earned Media &amp; Cultural Validation</span>
+            </div>
+            <h2 class="category-title">Publicity and Media Outreach</h2>
+            <div class="gold-divider-sm"></div>
+
+            <p class="category-lead">
+              Earned media coverage provides third-party validation that money cannot directly buy. A well-placed interview, podcast appearance, or publication feature elevates an author from a commercial seller to a respected literary voice. This pillar secures targeted press opportunities that build cultural authority and introduce your work to curated audiences.
+            </p>
+
+            <div class="category-deep-dive">
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">What This Category Involves</h3>
+                <p>
+                  Strategic public relations customized for the literary ecosystem. I craft professional press releases with authentic newsworthiness, develop tailored media kits, identify relevant podcast hosts and cultural interviewers, and pitch guest editorial articles centered around the thematic core of your book.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Why It Matters to Authors</h3>
+                <p>
+                  Podcast appearances and literary media coverage offer long-tail discoverability. Years after an episode airs or an article is published, listeners and readers continue to discover the author through search engines, creating a compounding stream of organic reader introductions.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">The Core Problem It Addresses</h3>
+                <p>
+                  Generic press releases blasted to disinterested lists that end up in spam, inability to secure podcast invitations, and missed opportunities to tie a book's thematic content to timely cultural conversations.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Strategic Commercial Value</h3>
+                <p>
+                  Prestige-tier backlinks to your author website, high-credibility media badges ("As Featured In"), deep reader trust built through long-form conversations, and sustainable exposure to audiences that traditional ads cannot reach.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-list-container">
+              <h3 class="services-list-heading">Specific Services Included in Pillar 06 (7 Services):</h3>
+              <ol class="services-detailed-list">
+                <li class="service-detail-item">
+                  <span class="service-num-badge">01</span>
+                  <strong>Press release development:</strong> Crafting newsworthy, journalist-friendly press releases written to industry standards with high hook appeal.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">02</span>
+                  <strong>Literary media outreach:</strong> Direct outreach and pitching to specialized book review sites, online magazines, and literary editors.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">03</span>
+                  <strong>Podcast outreach:</strong> Identification and personalized pitching to genre-relevant podcasts, author talk shows, and topical niche broadcasters.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">04</span>
+                  <strong>Author interview outreach:</strong> Securing written, audio, and video interview features on established book blogs and cultural lifestyle platforms.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">05</span>
+                  <strong>Guest article opportunities:</strong> Pitching, structuring, and placing author-written thought pieces and essays in relevant digital publications.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">06</span>
+                  <strong>Literary publication outreach:</strong> Submitting feature requests and interview queries to independent review outlets and trade publications.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">07</span>
+                  <strong>Digital publicity campaigns:</strong> Orchestrated online media bursts coordinated around release weeks, seasonal anniversaries, or timely cultural milestones.
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="category-media-column">
+            <div class="category-media-sticky">
+              <div class="category-media-frame">
+                <!-- Replaced motherboard photo with authentic podcast microphone in studio -->
+                <img 
+                  src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=80" 
+                  alt="Broadcast microphone and studio setup representing author podcast and publicity outreach" 
+                  class="category-image"
+                  width="900" 
+                  height="600"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1512756290469-ec264b7fbf87?auto=format&fit=crop&w=900&q=80';">
+                <div class="category-media-caption">
+                  <span class="caption-pillar">Pillar 06</span>
+                  <span class="caption-desc">Literary Publicity, Podcast Pitching &amp; Earned Media</span>
+                </div>
+              </div>
+              <div class="category-quote-box">
+                <p class="quote-text">"Publicity is about answering one fundamental question: why does this book matter to the wider cultural conversation today?"</p>
+                <span class="quote-author">Israel Victor</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Category 07: Marketing Strategy & Campaign Management -->
+    <section class="category-section section-spacing" id="category-7">
+      <div class="container">
+        <div class="category-grid">
+          
+          <div class="category-content">
+            <div class="category-badge-wrap">
+              <span class="category-num">Pillar 07</span>
+              <span class="category-tag">Strategic Direction &amp; Analytical Governance</span>
+            </div>
+            <h2 class="category-title">Marketing Strategy and Campaign Management</h2>
+            <div class="gold-divider-sm"></div>
+
+            <p class="category-lead">
+              Random marketing acts produce random marketing results. Sustainable publishing success is the direct outcome of disciplined campaign planning, thorough competitor research, data analysis, and long-term positioning. This pillar unites all marketing initiatives into an orchestrated, measurable master plan.
+            </p>
+
+            <div class="category-deep-dive">
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">What This Category Involves</h3>
+                <p>
+                  Comprehensive strategic oversight. I develop end-to-end promotional roadmaps, build detailed week-by-week launch timelines, analyze genre competition, track marketing expenditures, audit digital storefront visibility, and deliver actionable performance reports that eliminate guesswork from your publishing career.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Why It Matters to Authors</h3>
+                <p>
+                  Writing a book requires immense creative energy; managing dozens of marketing channels simultaneously leads to overwhelm and poor execution. Having an experienced marketing strategist guide your campaigns ensures every dollar and hour is deployed where it yields maximum commercial impact.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">The Core Problem It Addresses</h3>
+                <p>
+                  Frantic, reactive marketing efforts, lack of a clear timeline leading up to publication, post-launch abandonment of titles, and zero visibility into which marketing channels are truly producing a positive return.
+                </p>
+              </div>
+
+              <div class="deep-dive-card">
+                <h3 class="deep-dive-title">Strategic Commercial Value</h3>
+                <p>
+                  Complete operational clarity, disciplined budget allocation, timely campaign execution, risk reduction, and a compounding strategic asset base that grows stronger with every release.
+                </p>
+              </div>
+            </div>
+
+            <div class="services-list-container">
+              <h3 class="services-list-heading">Specific Services Included in Pillar 07 (12 Services):</h3>
+              <ol class="services-detailed-list">
+                <li class="service-detail-item">
+                  <span class="service-num-badge">01</span>
+                  <strong>Full book marketing strategy:</strong> Comprehensive custom marketing blueprint synthesizing branding, paid advertising, outreach, and metadata into a unified master roadmap.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">02</span>
+                  <strong>Book launch planning:</strong> 90-day phase-by-phase launch schedule covering pre-launch buzz, release week bursts, and post-launch maintenance.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">03</span>
+                  <strong>Post-launch marketing:</strong> Structured continuity campaigns to prevent the post-launch sales drop-off and stabilize baseline sales velocity.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">04</span>
+                  <strong>Competitor research:</strong> In-depth competitive audits of top sellers in your category, analyzing pricing, cover tropes, review velocity, and ad placement.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">05</span>
+                  <strong>Reader demographic research:</strong> Granular profiling of primary and secondary readership segments, purchasing preferences, and discovery habits.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">06</span>
+                  <strong>Genre research:</strong> Commercial analysis of macro and micro-trends within your subgenre to capitalize on emerging reader appetites.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">07</span>
+                  <strong>Campaign planning and calendars:</strong> Detailed editorial and promotional timelines mapping out every milestone, email broadcast, and discount window.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">08</span>
+                  <strong>Performance monitoring:</strong> Continuous data tracking across ad platforms, retailer ranking movements, and conversion efficiency.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">09</span>
+                  <strong>Campaign analysis:</strong> Diagnostic evaluations identifying bottlenecks in the reader acquisition funnel and opportunities for rapid refinement.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">10</span>
+                  <strong>Marketing reports:</strong> Clear, jargon-free monthly or campaign-specific reports highlighting return on investment, sales trends, and future recommendations.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">11</span>
+                  <strong>Book visibility audits:</strong> Deep-dive assessments of your existing book listings, metadata health, cover competitiveness, and retail conversion friction.
+                </li>
+                <li class="service-detail-item">
+                  <span class="service-num-badge">12</span>
+                  <strong>Long-term marketing planning:</strong> Multi-year strategic consulting designed to build catalog momentum, series read-through, and enduring brand equity.
+                </li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="category-media-column">
+            <div class="category-media-sticky">
+              <div class="category-media-frame">
+                <img 
+                  src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=80" 
+                  alt="Strategic planning and campaign management session" 
+                  class="category-image"
+                  width="900" 
+                  height="600"
+                  onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80';">
+                <div class="category-media-caption">
+                  <span class="caption-pillar">Pillar 07</span>
+                  <span class="caption-desc">Campaign Governance, Market Intelligence &amp; Analytics</span>
+                </div>
+              </div>
+              <div class="category-quote-box">
+                <p class="quote-text">"Hope is not a book marketing strategy. Sustainable authorship requires data, discipline, and systematic execution."</p>
+                <span class="quote-author">Israel Victor</span>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
 
     <!-- Final Call to Action -->
-    <section class="section cta-banner" aria-labelledby="cta-heading">
-      <div class="container">
-        <div class="cta-inner reveal">
-          <div class="cta-content">
-            <p class="eyebrow">Next Step</p>
-            <h2 id="cta-heading" class="cta-title">Let's Build a Marketing Approach Around Your Book.</h2>
-            <p class="cta-text">
-              Tell me about your title, your audience, and where you are in the publishing journey. I will recommend the services or package that fit your goals, timeline, and budget, with no obligation attached.
-            </p>
-            <div class="cta-buttons">
-              <a href="contact.html" class="btn btn-primary">Send a Project Enquiry</a>
-              <a href="pricing.html" class="btn btn-outline-navy">View Pricing Packages</a>
-            </div>
-          </div>
+    <section class="cta-section section-spacing">
+      <div class="container text-center">
+        <span class="eyebrow eyebrow-light">Tailored Campaign Architecture</span>
+        <h2 class="cta-title">Ready to Build Your Book's Marketing Strategy?</h2>
+        <div class="gold-divider"></div>
+        <p class="cta-lead">
+          Whether you require targeted Amazon advertising, a complete book launch roadmap, or a total brand elevation, I am prepared to evaluate your project and craft an integrated marketing framework designed for genuine reader discovery.
+        </p>
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn btn-primary">Request a Project Consultation</a>
+          <a href="pricing.html" class="btn btn-secondary">Review Service Packages</a>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Site Footer (Logo intentionally omitted on Services page per brand rules) -->
+  <!-- Footer: No logo on Services page per brand guidelines -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand-col">
-          <a href="index.html" class="footer-brand-link">
-            <div>
-              <span class="footer-brand-name">Israel Victor</span>
-              <span class="footer-brand-sub">Professional Book Marketing</span>
-            </div>
-          </a>
-          <p class="footer-bio">
-            Helping authors develop visibility, connect with relevant readers, strengthen their author brands, and market their books strategically.
-          </p>
-        </div>
-
-        <div class="footer-nav-col">
-          <h3 class="footer-heading">Navigation</h3>
-          <ul class="footer-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="services.html">Services</a></li>
-            <li><a href="about.html">About Me</a></li>
-            <li><a href="faq.html">FAQ</a></li>
-            <li><a href="pricing.html">Pricing</a></li>
-            <li><a href="contact.html">Contact Me</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-nav-col">
-          <h3 class="footer-heading">Core Focus Areas</h3>
-          <ul class="footer-links">
-            <li><a href="services.html#branding-design">Book Branding &amp; Design</a></li>
-            <li><a href="services.html#promotion-advertising">Book Promotion &amp; Ads</a></li>
-            <li><a href="services.html#reader-outreach">Reader &amp; Blogger Outreach</a></li>
-            <li><a href="services.html#amazon-discoverability">Amazon Discoverability</a></li>
-            <li><a href="services.html#strategy-management">Marketing Strategy</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-contact-col">
-          <h3 class="footer-heading">Direct Enquiry</h3>
-          <p class="footer-contact-note">
-            Have a question about promoting your book or selecting the right marketing package? Send an email or use the project enquiry form.
-          </p>
-          <a href="mailto:israelvictor.books@gmail.com" class="footer-email">israelvictor.books@gmail.com</a>
-          <div class="footer-cta-wrap">
-            <a href="contact.html" class="btn btn-secondary btn-sm">Go to Contact Form</a>
-          </div>
-        </div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-brand-link">
+          <span class="brand-text">
+            <span class="brand-name">Israel Victor</span>
+            <span class="brand-tagline">Professional Book Marketing</span>
+          </span>
+        </a>
+        <p class="footer-summary">
+          Strategic, transparent, and data-guided book marketing services for ambitious fiction and non-fiction authors seeking sustainable reader discoverability and long-term publishing success.
+        </p>
       </div>
 
-      <div class="footer-bottom">
-        <p class="footer-copy">&copy; <span id="current-year">2025</span> Israel Victor. Professional Book Marketing. All rights reserved.</p>
+      <div class="footer-nav">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="contact.html">Contact Me</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h3 class="footer-heading">Direct Inquiries</h3>
+        <p class="footer-contact-item">
+          <strong>Email:</strong><br>
+          <a href="mailto:israelvictor.books@gmail.com" class="footer-link">israelvictor.books@gmail.com</a>
+        </p>
+        <p class="footer-contact-note">
+          Consultations provided exclusively by written project assessment following your inquiry.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="copyright">&copy; 2025 Israel Victor. All rights reserved.</p>
+        <p class="footer-disclaimer">
+          Independent book marketing practice. Professional marketing services only; not a publisher, literary agency, or manuscript editorial service.
+        </p>
       </div>
     </div>
   </footer>
 
-  <!-- Inline Vanilla JavaScript for Navigation & Scroll Animations -->
+  <!-- Vanilla JavaScript -->
   <script>
-    (function () {
-      'use strict';
-
-      // Set dynamic copyright year
-      var yearEl = document.getElementById('current-year');
-      if (yearEl) {
-        yearEl.textContent = new Date().getFullYear();
-      }
-
+    document.addEventListener('DOMContentLoaded', function () {
       // Mobile Navigation Toggle
       var navToggle = document.getElementById('nav-toggle');
       var siteNav = document.getElementById('site-nav');
-      var siteHeader = document.getElementById('site-header');
 
       if (navToggle && siteNav) {
         navToggle.addEventListener('click', function () {
           var isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
-          navToggle.setAttribute('aria-expanded', String(!isExpanded));
-          siteNav.classList.toggle('is-open');
-          document.body.classList.toggle('nav-open');
+          navToggle.setAttribute('aria-expanded', !isExpanded);
+          siteNav.classList.toggle('active');
         });
 
-        // Close mobile menu when pressing Escape
-        document.addEventListener('keydown', function (event) {
-          if (event.key === 'Escape' && siteNav.classList.contains('is-open')) {
+        // Close menu on navigation click
+        var navLinks = siteNav.querySelectorAll('.nav-link');
+        navLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
             navToggle.setAttribute('aria-expanded', 'false');
-            siteNav.classList.remove('is-open');
-            document.body.classList.remove('nav-open');
-            navToggle.focus();
+            siteNav.classList.remove('active');
+          });
+        });
+      }
+
+      // Smooth scrolling for category index links
+      var indexLinks = document.querySelectorAll('.category-index-link');
+      indexLinks.forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          e.preventDefault();
+          var targetId = this.getAttribute('href');
+          var targetElem = document.querySelector(targetId);
+          if (targetElem) {
+            var headerOffset = 90;
+            var elementPosition = targetElem.getBoundingClientRect().top;
+            var offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+            window.scrollTo({
+              top: offsetPosition,
+              behavior: 'smooth'
+            });
           }
         });
-      }
-
-      // Subtle header elevation on scroll
-      function handleHeaderScroll() {
-        if (!siteHeader) return;
-        if (window.scrollY > 24) {
-          siteHeader.classList.add('is-scrolled');
-        } else {
-          siteHeader.classList.remove('is-scrolled');
-        }
-      }
-      window.addEventListener('scroll', handleHeaderScroll, { passive: true });
-      handleHeaderScroll();
-
-      // Scroll-triggered Reveal Animations (respecting prefers-reduced-motion)
-      var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right');
-
-      if (prefersReducedMotion) {
-        revealElements.forEach(function (el) {
-          el.classList.add('is-visible');
-        });
-      } else if ('IntersectionObserver' in window) {
-        var observer = new IntersectionObserver(function (entries, obs) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('is-visible');
-              obs.unobserve(entry.target);
-            }
-          });
-        }, {
-          root: null,
-          rootMargin: '0px 0px -50px 0px',
-          threshold: 0.1
-        });
-
-        revealElements.forEach(function (el) {
-          observer.observe(el);
-        });
-      } else {
-        revealElements.forEach(function (el) {
-          el.classList.add('is-visible');
-        });
-      }
-    })();
+      });
+    });
   </script>
+
 </body>
 </html>
+```
